@@ -1,0 +1,17 @@
+{
+  "name": "university-study-skills",
+  "displayName": "University Study Skills",
+  "version": "1.0.0",
+  "description": "Structured university study skills for AI coding agents: slide-by-slide course PPT review (ppt) and question-by-question past exam paper study with PPT source tracing and answer-key verification (exam).",
+  "author": {
+    "name": "dangruiyuan",
+    "url": "https://github.com/dangruiyuan"
+  },
+  "homepage": "https://github.com/dangruiyuan/university-study-skills",
+  "repository": "https://github.com/dangruiyuan/university-study-skills",
+  "suggestedPrompts": [
+    "用 ppt 技能复习 课件ppt/，范围是第 1 章到最后",
+    "用 exam 技能带我逐题精讲这份期末真题并溯源到老师 PPT 页码",
+    "核查当前课程文件夹里的 PPT 是否缺页并生成复习计划 plan.md 与例题索引 example.md"
+  ]
+}
